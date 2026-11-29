@@ -28,6 +28,22 @@ functions.
 .. autofunction:: parse_one_component_value
 
 
+Sanitizing
+----------
+
+For rich-text contexts, an optional, higher-level helper resolves custom
+properties within a single declaration list and drops anything that could
+fetch remote resources or use disallowed properties or functions:
+
+.. autofunction:: sanitize_declarations
+
+.. module:: tinycss2.sanitizer
+.. autoclass:: SanitizedDeclarations
+.. autoclass:: DroppedDeclaration
+
+.. module:: tinycss2
+
+
 Serialization
 -------------
 
