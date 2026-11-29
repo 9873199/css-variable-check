@@ -1,0 +1,17 @@
+{
+  "uid": 2125,
+  "score": 3,
+  "regression": {
+    "passed": 17150,
+    "failed": 0
+  },
+  "independent": {
+    "passed": 10,
+    "failed": 3
+  },
+  "root_causes": [
+    "CSS dependency graph must include references inside fallback even if not selected; stack-based lazy expansion incorrectly validates a cyclic definition.",
+    "An acyclic 500-alias chain producing one token triggers RecursionError and aborts the entire sanitizer."
+  ],
+  "frozen_source_unchanged": true
+}

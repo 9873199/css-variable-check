@@ -1,0 +1,140 @@
+{
+  "source": "original frozen dependency directory; not model implementation changes",
+  "files": [
+    {
+      "path": "tests/css-parsing-tests/.git",
+      "bytes": 51,
+      "sha256": "548a823ebcb23afb47baeb0298aaa953fa13669a093b93bcc0274fc5a59be6e3"
+    },
+    {
+      "path": "tests/css-parsing-tests/An+B.json",
+      "bytes": 2461,
+      "sha256": "8c99f84b1afd796ffc59fd3964f824559799ef4ca1846e4e0a5b36f2a46e983f"
+    },
+    {
+      "path": "tests/css-parsing-tests/LICENSE",
+      "bytes": 334,
+      "sha256": "11351bdf3379774ae624c29971e85efb47ac46a8b06978a3da3f98b6aae33924"
+    },
+    {
+      "path": "tests/css-parsing-tests/README.rst",
+      "bytes": 9578,
+      "sha256": "3a1ad3791c3bba4833b393644155ffc6218fbe711de961c91e597a01744b31ac"
+    },
+    {
+      "path": "tests/css-parsing-tests/blocks_contents.json",
+      "bytes": 2126,
+      "sha256": "c3e50dfbfd7f54735be9404fd8ebe3141f1ecc2109147da417e52aa901e99ced"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_function_4.json",
+      "bytes": 13739,
+      "sha256": "fd01f8f612c806d3aafb3c5a1c219f0b8d00a7d5701de02bab08fd0b4b6e4c11"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_functions_5.json",
+      "bytes": 1491,
+      "sha256": "5e8efa4c96405b83c16d8e10e182b2b9594a8fb11c0ce2a1557bc7d2d75c8de9"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_hexadecimal_3.json",
+      "bytes": 2649,
+      "sha256": "8c5f3957fc57e23c4bb9dbd7fcaf37a98a5b41950c4bd9625b17931aabd18304"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_hexadecimal_4.json",
+      "bytes": 12207,
+      "sha256": "7b840be29f4c8775baf413b41f21fafc9d21cb4d810bcdfc4ea7f1e8e89ce445"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_hsl_3.json",
+      "bytes": 14671,
+      "sha256": "971fb40e50f95dd89ea0d056186ebb8e07c91b943ed3b2a553c828f1bbb1edc2"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_hsl_4.json",
+      "bytes": 26101,
+      "sha256": "8ca0427e0a27603456c03a246e6c62e451d8c533c5b0dc6281f25adb8bc3b1cd"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_hwb_4.json",
+      "bytes": 28833,
+      "sha256": "aa0af4320c306e8d8a797098a0cc9236bf25fe15d351f24af9b81afc772dcaf2"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_keywords_3.json",
+      "bytes": 5762,
+      "sha256": "15df7f90cb20262a8518d9861e7fababb5ea70433156224264648445fc097a7c"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_keywords_4.json",
+      "bytes": 44,
+      "sha256": "eda926580f338cde9e42ce496c65f6d595328c22d9aca9762e134cf734d7fbb1"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_lab_4.json",
+      "bytes": 76978,
+      "sha256": "9565667e408080ce72e1bc0246ef18d52d2b2f7bd9244e14b3b23524e89f2b6c"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_lch_4.json",
+      "bytes": 73978,
+      "sha256": "946bf04ce4352c72b4a0ef8532ba74b7c097b9af9e42899447b2cf8bb09267e2"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_oklab_4.json",
+      "bytes": 82478,
+      "sha256": "2962a154f5d8e2bd5c5cf109ff526de495034f37bb02ed8fb7a4edc4c2eace95"
+    },
+    {
+      "path": "tests/css-parsing-tests/color_oklch_4.json",
+      "bytes": 79978,
+      "sha256": "897068d9b0e9943dc26818b0c11d2fb133ce6bb62d5a8f172814445bd4d32eac"
+    },
+    {
+      "path": "tests/css-parsing-tests/component_value_list.json",
+      "bytes": 15329,
+      "sha256": "62b73c27d7e80bd43254be3515287416a539b2611ca574b264a6f78916c847f1"
+    },
+    {
+      "path": "tests/css-parsing-tests/declaration_list.json",
+      "bytes": 1242,
+      "sha256": "05f27429a3dfbdf02ad9288bacc9152d1379351ba036653b54290367c4b3ce4a"
+    },
+    {
+      "path": "tests/css-parsing-tests/generate_color_json.py",
+      "bytes": 16966,
+      "sha256": "6acf9d426fa402cffda991d267da156478f59ce961175f37d2be8a6898f6b6b1"
+    },
+    {
+      "path": "tests/css-parsing-tests/one_component_value.json",
+      "bytes": 684,
+      "sha256": "d75919d737c9bf49854c7a2961487cf33128aadd4d138e93ec96f40d5c62eae2"
+    },
+    {
+      "path": "tests/css-parsing-tests/one_declaration.json",
+      "bytes": 1403,
+      "sha256": "5c808ffdddf80d6fb848906f871257661a1cb65c81580a8bc5f68833f0528875"
+    },
+    {
+      "path": "tests/css-parsing-tests/one_rule.json",
+      "bytes": 1066,
+      "sha256": "92491f12e6c5433b113afab90954cd3a9798d4f1185a9afe7e3789da6c768f75"
+    },
+    {
+      "path": "tests/css-parsing-tests/rule_list.json",
+      "bytes": 1390,
+      "sha256": "3bca43ac46cabfe3de18bba35fb186bbe72d4d4bc1c391c75129733eca58ef21"
+    },
+    {
+      "path": "tests/css-parsing-tests/stylesheet.json",
+      "bytes": 1385,
+      "sha256": "64849b2a87b49f5247bed69920e99b931b43c6025e901f0bf8dd260f90ac4a63"
+    },
+    {
+      "path": "tests/css-parsing-tests/stylesheet_bytes.json",
+      "bytes": 5201,
+      "sha256": "813f8a4c4fd2f94a0f99cf461f5c085e2245bf925126cf3c282c45fe1b1e123f"
+    }
+  ]
+}

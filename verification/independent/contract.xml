@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="13" time="0.280" timestamp="2026-11-30T01:27:42.988997+08:00" hostname="DESKTOP-BPAMAV8"><testcase classname="test_contract" name="test_plain_and_string" time="0.001" /><testcase classname="test_contract" name="test_no_url_through_variable[url(x)]" time="0.001" /><testcase classname="test_contract" name="test_no_url_through_variable[u\\72l(x)]" time="0.001" /><testcase classname="test_contract" name="test_no_url_through_variable[URL(&quot;x&quot;)]" time="0.001" /><testcase classname="test_contract" name="test_cascade_important" time="0.001" /><testcase classname="test_contract" name="test_missing_nested_fallback" time="0.001" /><testcase classname="test_contract" name="test_normal_cycle_fallback" time="0.001" /><testcase classname="test_contract" name="test_count_per_occurrence" time="0.001" /><testcase classname="test_contract" name="test_isolation" time="0.001" /><testcase classname="test_contract" name="test_round_trip" time="0.001" /><testcase classname="test_contract" name="test_cycle_graph_includes_fallback_edges[--a:var(--a,red);color:var(--a,blue)]" time="0.002"><failure message="AssertionError: assert 'red' == 'blue'&#10;  &#10;  - blue&#10;  + red">css = '--a:var(--a,red);color:var(--a,blue)'
+
+    @pytest.mark.parametrize('css',[
+     '--a:var(--a,red);color:var(--a,blue)',
+     '--a:var(--b,var(--a));--b:green;color:var(--a,blue)',
+    ])
+    def test_cycle_graph_includes_fallback_edges(css):
+     # Every var() reference in a custom-property value contributes a dependency,
+     # including fallback references. A self dependency invalidates --a.
+&gt;    assert value(clean(css),'color')=='blue'
+E    AssertionError: assert 'red' == 'blue'
+E      
+E      - blue
+E      + red
+
+test_contract.py:33: AssertionError</failure></testcase><testcase classname="test_contract" name="test_cycle_graph_includes_fallback_edges[--a:var(--b,var(--a));--b:green;color:var(--a,blue)]" time="0.001"><failure message="AssertionError: assert 'green' == 'blue'&#10;  &#10;  - blue&#10;  + green">css = '--a:var(--b,var(--a));--b:green;color:var(--a,blue)'
+
+    @pytest.mark.parametrize('css',[
+     '--a:var(--a,red);color:var(--a,blue)',
+     '--a:var(--b,var(--a));--b:green;color:var(--a,blue)',
+    ])
+    def test_cycle_graph_includes_fallback_edges(css):
+     # Every var() reference in a custom-property value contributes a dependency,
+     # including fallback references. A self dependency invalidates --a.
+&gt;    assert value(clean(css),'color')=='blue'
+E    AssertionError: assert 'green' == 'blue'
+E      
+E      - blue
+E      + green
+
+test_contract.py:33: AssertionError</failure></testcase><testcase classname="test_contract" name="test_deep_alias_chain_with_single_output_token" time="0.017"><failure message="RecursionError: maximum recursion depth exceeded">def test_deep_alias_chain_with_single_output_token():
+     css='--v0:red;'+''.join('--v%d:var(--v%d);'%(i,i-1) for i in range(1,501))+'color:var(--v500)'
+&gt;    assert value(clean(css,1),'color')=='red'
+                  ^^^^^^^^^^^^
+
+test_contract.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+test_contract.py:8: in clean
+    def clean(s,n=1000):return sanitize(s,{'color','width','content','border'},{'calc','min','max'},n)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:343: in sanitize_declarations
+    value = expander.expand_declaration_value(node.value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:184: in expand_declaration_value
+    expanded, count = self._expand(tokens, frozenset(), self.remaining,
+..\replay-source\tinycss2\sanitizer.py:204: in _expand
+    replacement, replacement_size = self._expand_var(
+..\replay-source\tinycss2\sanitizer.py:238: in _expand_var
+    return self._expand_variable(name, stack, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:249: in _expand_variable
+    tokens, size = self._expand(
+..\replay-source\tinycss2\sanitizer.py:204: in _expand
+    replacement, replacement_size = self._expand_var(
+..\replay-source\tinycss2\sanitizer.py:238: in _expand_var
+    return self._expand_variable(name, stack, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:249: in _expand_variable
+    tokens, size = self._expand(
+..\replay-source\tinycss2\sanitizer.py:204: in _expand
+    replacement, replacement_size = self._expand_var(
+..\replay-source\tinycss2\sanitizer.py:238: in _expand_var
+    return self._expand_variable(name, stack, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:249: in _expand_variable
+    tokens, size = self._expand(
+..\replay-source\tinycss2\sanitizer.py:204: in _expand
+    replacement, replacement_size = self._expand_var(
+..\replay-source\tinycss2\sanitizer.py:238: in _expand_var
+    return self._expand_variable(name, stack, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:249: in _expand_variable
+    tokens, size = self._expand(
+..\replay-source\tinycss2\sanitizer.py:204: in _expand
+    replacement, replacement_size = self._expand_var(
+..\replay-source\tinycss2\sanitizer.py:238: in _expand_var
+    return self._expand_variable(name, stack, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\replay-source\tinycss2\sanitizer.py:249: in _expand_variable
+    tokens, size = self._expand(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;tinycss2.sanitizer._VarExpander object at 0x000001F4FBFE21A0&gt;
+tokens = [&lt;FunctionBlock var( … )&gt;]
+stack = frozenset({'--v180', '--v181', '--v182', '--v183', '--v184', '--v185', ...})
+limit = 1, count_all = True
+
+    def _expand(self, tokens, stack, limit, count_all):
+        """Expand tokens, returning (new tokens, substituted token count).
+    
+        ``limit`` bounds the substituted token count of the returned list;
+        :class:`_BudgetExceededError` is raised as soon as it is exceeded, before
+        a larger intermediate list is built. When ``count_all`` is true,
+        every returned token counts, not only substituted ones: this is used
+        for variable values and fallbacks, whose whole content is inserted
+        by substitution.
+    
+        """
+        result = []
+        size = 0
+        for token in tokens:
+            if token.type == 'function' and token.lower_name == 'var':
+&gt;               replacement, replacement_size = self._expand_var(
+                    token, stack, limit - size)
+E               RecursionError: maximum recursion depth exceeded
+
+..\replay-source\tinycss2\sanitizer.py:204: RecursionError
+!!! Recursion error detected, but the origin of the recursion could not be located.
+  Displaying first and last 10 stack frames out of 968.
+  Pass `--full-trace` to see all frames.</failure></testcase></testsuite></testsuites>

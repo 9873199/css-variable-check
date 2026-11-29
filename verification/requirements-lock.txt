@@ -1,0 +1,10 @@
+colorama==0.4.6
+iniconfig==2.3.1
+packaging==26.4
+pip==25.3
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+pytest-socket==0.8.1
+-e git+https://github.com/Kozea/tinycss2@2cab2705158e2b9131e0e8537b8c62b4fb5619f5#egg=tinycss2
+webencodings==0.6.1
